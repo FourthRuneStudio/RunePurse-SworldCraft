@@ -1,6 +1,6 @@
 # SworldCraft — RunePurse
 
-![RunePurse](./Purserune.png)
+![RunePurse](./pureserune2.png)
 
 **RunePurse** is a NeoForge economy mod for Minecraft that introduces **Rune Coins**, an ancient currency engraved with a glowing cyan rune.
 
