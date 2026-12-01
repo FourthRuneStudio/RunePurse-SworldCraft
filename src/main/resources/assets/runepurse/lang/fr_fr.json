@@ -1,0 +1,6 @@
+{
+  "item.runepurse.rune_coin": "\u00c9cu runique",
+  "message.runepurse.balance": "Solde : %s $",
+  "message.runepurse.deposit": "+%s $ \u00b7 Solde : %s $",
+  "message.runepurse.full": "Ton solde a atteint sa limite."
+}

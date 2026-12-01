@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="runepurse"
+version="0.1.1"
+displayName="SworldCraft - RunePurse"
+authors="FourthRuneStudio"
+description="Deposit Rune Coins and check your balance with /money."
+
+[[dependencies.runepurse]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.102,26.4)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.runepurse]]
+modId="minecraft"
+type="required"
+versionRange="[26.3]"
+ordering="NONE"
+side="BOTH"
